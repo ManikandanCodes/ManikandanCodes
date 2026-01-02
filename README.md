@@ -8,7 +8,7 @@
 - 💻 Java Full Stack Developer with strong hands-on project experience
 - 🔭 Check out my **GitHub Projects**: [github.com/ManikandanCodes](https://github.com/ManikandanCodes)
 - 🌱 Currently improving **DSA, System Design & Advanced Spring Boot**
-- 🧠 Interested in **Backend Architecture, Clean Code & DevOps basics**
+- 🧠 Interested in **Frontend and Backend Architecture, Clean Code & DevOps basics**
 - 📍 Open to **Remote & Chennai-based opportunities**
 - ⚡ Fun fact: I love turning ideas into real-world applications
 
@@ -25,27 +25,40 @@
 
 ### 🛠️ Tech Stack I Work With
 
-#### 👨‍💻 Languages & Frameworks
-<img height="50" src="https://img.icons8.com/color/48/java-coffee-cup-logo.png"/>
-<img height="50" src="https://img.icons8.com/color/48/spring-logo.png"/>
-<img height="50" src="https://img.icons8.com/color/48/angularjs.png"/>
-<img height="50" src="https://img.icons8.com/color/48/javascript.png"/>
-<img height="50" src="https://img.icons8.com/color/48/html-5.png"/>
-<img height="50" src="https://img.icons8.com/color/48/css3.png"/>
+### 🧑‍💻 Languages & Frameworks
 
-#### 🗄️ Databases & Tools
-<img height="50" src="https://img.icons8.com/color/48/mysql-logo.png"/>
-<img height="50" src="https://img.icons8.com/color/48/git.png"/>
-<img height="50" src="https://img.icons8.com/color/48/github.png"/>
-<img height="50" src="https://img.icons8.com/color/48/docker.png"/>
+<p align="left">
+  <img src="https://img.icons8.com/color/48/java-coffee-cup-logo.png" />
+  <img src="https://img.icons8.com/color/48/spring-logo.png" />
+  <img src="https://img.icons8.com/color/48/angularjs.png" />
+  <img src="https://img.icons8.com/color/48/javascript.png" />
+  <img src="https://img.icons8.com/color/48/html-5.png" />
+  <img src="https://img.icons8.com/color/48/css3.png" />
+</p>
+
+
+### 🗄️ Databases & Tools
+
+<p align="left">
+  <img src="https://img.icons8.com/color/48/mysql-logo.png" />
+  <img src="https://img.icons8.com/color/48/git.png" />
+  <img src="https://img.icons8.com/color/48/github.png" />
+  <img src="https://img.icons8.com/color/48/docker.png" />
+  <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" height="48"/>
+</p>
+
 
 ---
 
 ### 🧰 IDEs & Platforms
-<img height="50" src="https://img.icons8.com/color/48/visual-studio-code-2019.png"/>
-<img height="50" src="https://img.icons8.com/officel/48/java-eclipse.png"/>
-<img height="50" src="https://img.icons8.com/color/48/intellij-idea.png"/>
-<img height="50" src="https://img.icons8.com/color/48/postman-api.png"/>
+
+<p align="left">
+  <img src="https://img.icons8.com/color/48/visual-studio-code-2019.png"/>
+  <img src="https://img.icons8.com/officel/48/java-eclipse.png"/>
+  <img src="https://img.icons8.com/color/48/intellij-idea.png"/>
+  <img src="https://img.icons8.com/color/48/postman-api.png"/>
+</p>
+
 
 ---
 
