@@ -56,7 +56,7 @@
   <img src="https://img.icons8.com/color/48/visual-studio-code-2019.png"/>
   <img src="https://img.icons8.com/officel/48/java-eclipse.png"/>
   <img src="https://img.icons8.com/color/48/intellij-idea.png"/>
-  <img src="https://img.icons8.com/color/48/postman-api.png"/>
+  <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" height="48"/>
 </p>
 
 
